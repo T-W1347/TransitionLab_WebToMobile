@@ -1,0 +1,3 @@
+This is a project that I added my own improvements too for my Mobile Computing Class.
+
+I added a live timer and a scale to this project through improvements to the JavaScript. The scale allows users to better gauge distance when observing the map, and the timer allows the reader to see the current time. The timer is made with a basic setInterval function, calling every second to update the time. The scale involves utilizing the built in scale function from the library, allowing some customization to make it appear where and how you want on the map.
